@@ -1,5 +1,16 @@
 # apiDoc Changelog
 
+## [4.0.5](https://github.com/cdcabrera/apidoc/compare/5f037abc86b8932795b5021a0701b9a3499abbf8...5872079b5e24b5548180cc98bac020b57cd3f2bd) (2026-12-08)
+
+
+### Builds
+* **deps** lock update ([#223](https://github.com/cdcabrera/apidoc/pull/223)) ([5872079](https://github.com/cdcabrera/apidoc/commit/5872079b5e24b5548180cc98bac020b57cd3f2bd))
+* **deps-dev** bump dev group with 3 updates ([#222](https://github.com/cdcabrera/apidoc/pull/222)) ([d261ed1](https://github.com/cdcabrera/apidoc/commit/d261ed1af4707a27e01af5bfda927d9277d461c3))
+* **deps** bump glob from 14.0.4 to 14.0.6 ([#220](https://github.com/cdcabrera/apidoc/pull/220)) ([c462ccb](https://github.com/cdcabrera/apidoc/commit/c462ccb27df97342d794b3dbfd12b0544d2ed66a))
+* **deps-dev** bump the dev group with 2 updates ([#217](https://github.com/cdcabrera/apidoc/pull/217)) ([f351634](https://github.com/cdcabrera/apidoc/commit/f351634388d995a788fe87f06a4a9b522d93c579))
+* **deps** bump the prod group with 2 updates ([#216](https://github.com/cdcabrera/apidoc/pull/216)) ([63d4f7c](https://github.com/cdcabrera/apidoc/commit/63d4f7c0076367fef18541f3c833bf0d77e33e4c))
+* **deps-dev** bump eslint from 10.13.0 to 10.14.0 ([#214](https://github.com/cdcabrera/apidoc/pull/214)) ([af8f3a7](https://github.com/cdcabrera/apidoc/commit/af8f3a7c15d74deaee870d686fedf4e1f8129e05))
+
 ## [4.0.4](https://github.com/cdcabrera/apidoc/compare/906b5ed54535d28dd22770be49912f2381c1a845...051644fba947ef621e04df2f57501df255d1b48c) (2026-11-17)
 
 
